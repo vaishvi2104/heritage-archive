@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dadi-Nani Archives | Heritage Home Remedies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌿 Heritage Wisdom</div>
+        <nav>
+            <a href="#archive">Explore Archive</a>
+            <a href="#submit" class="nav-btn">Contribute a Remedy</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>The Heritage Home Remedies Archive</h1>
+        <p>Preserving generations of traditional family wisdom, natural wellness, and time-tested home care secrets in a free, permanent digital library.</p>
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search thousands of remedies (e.g., cough, turmeric, stomach)...">
+        </div>
+    </section>
+
+    <div class="category-container">
+        <button class="cat-chip active">All Remedies</button>
+        <button class="cat-chip">Seasonal Cold & Cough</button>
+        <button class="cat-chip">Baby & Child Care</button>
+        <button class="cat-chip">Digestion & Gut</button>
+        <button class="cat-chip">Skin & Hair Care</button>
+    </div>
+
+    <main class="archive-section" id="archive">
+        <h2>Time-Tested Remedies</h2>
+        <div class="remedies-grid">
+            </div>
+    </main>
+
+    <section class="submit-section" id="submit">
+        <div class="form-container">
+            <h2>Preserve Your Family's Wisdom</h2>
+            <p>Type in your grandmother's reliable remedies here. Once submitted, they save instantly to our cloud database forever.</p>
+            
+            <form id="remedyForm">
+                <div class="form-group">
+                    <label for="remedyTitle">Remedy Title</label>
+                    <input type="text" id="remedyTitle" placeholder="e.g., Ginger Honey Tea for Sore Throat" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="remedyCategory">Category</label>
+                    <select id="remedyCategory">
+                        <option>Seasonal Cold & Cough</option>
+                        <option>Baby & Child Care</option>
+                        <option>Digestion & Gut</option>
+                        <option>Skin & Hair Care</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="remedyIngredients">Ingredients Needed</label>
+                    <input type="text" id="remedyIngredients" placeholder="e.g., Fresh ginger root, 2 tbsp organic honey, hot water" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="remedyDesc">Preparation & Usage Instructions</label>
+                    <textarea id="remedyDesc" rows="5" placeholder="Step 1: Crush the ginger. Step 2: Boil it in water for 5 minutes... Describe the full detail here." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Save Permanently to Archive</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Heritage Wisdom Archive. Dedicated to preserving generations of family care secrets.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
